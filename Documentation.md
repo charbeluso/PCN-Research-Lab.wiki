@@ -51,19 +51,23 @@ This is my first time diving into the VR development world. My goal was to just 
 
 `Date:` Jan 17th, 2020 - Magruder Hall
 
-`Time:` **1:10 om - 3 pm**
+`Time:` **1:10 pm - 3:17 pm**
 
 **Goals:**
 * Get familiar with Psychtoolbox
 * Create own code that shows simple text (stereo & mono)
-* Make a 2D demo work on the VR lenses
 
 **What I Did:**
 * Set up the Github environment for this project
+* Showed different text on each eye
+* Tried to put a fixation cross
 
 **My Next Tasks:**
 * Get familiar with Psychtoolbox (do some tutorials)
+* Put git/Github on MATLAB
+* Make a 2D demo work on the VR lenses
 * Create a simple dot and see it through the lenses
 * Show a different image in each eye
-* Put a reference cross in the middle
-* Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage 
+* Put a fixation cross
+* Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
+* Create a 3D image
