@@ -102,12 +102,12 @@ This is my first time diving into the VR development world. My goal was to just 
 
 **Goals:**
 * Install Psychtoolbox on own laptop
-* Git/Github on MATLAB
+* Integrate Git/Github on MATLAB 
 * Make 2D demo work on VR
 
 **What I Did:**
 * Install Psychtoolbox on own laptop
-* Git/Github on MATLAB
+* Integrate Git/Github for MATLAB using this [link](https://blogs.mathworks.com/community/2014/10/20/matlab-and-git/)
 * Make 2D demo work on VR
 
 **My Next Tasks:**
