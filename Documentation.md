@@ -98,7 +98,7 @@ This is my first time diving into the VR development world. My goal was to just 
 
 `Date:` Jan 23rd, 2020 - Magruder Hall
 
-`Time:` **3 pm - 5:50 pm**
+`Time:` **3 pm - 5:40 pm**
 
 **Goals:**
 * Install Psychtoolbox on own laptop
@@ -106,12 +106,14 @@ This is my first time diving into the VR development world. My goal was to just 
 * Make 2D demo work on VR
 
 **What I Did:**
-* Install Psychtoolbox on own laptop
-* Integrate Git/Github for MATLAB using this [link](https://blogs.mathworks.com/community/2014/10/20/matlab-and-git/)
-* Make 2D demo work on VR
+* Installed Psychtoolbox on own laptop
+* Integrated Git/Github for MATLAB using this [link](https://blogs.mathworks.com/community/2014/10/20/matlab-and-git/)
+* Made 2D dotgrid demo to work on VR
+* Made the 3D rotating dot cylinder demo (a 3D stimuli without stereoscopic presentation) work on VR
 
 **My Next Tasks:**
-* Create Dot & Move It
+* Could possibly make 3D image and import the .obj file into Matlab and see it through the VR
+* Make a demo work with head tracking
 * Show a different image in each eye
 * Put a fixation cross
 * Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
