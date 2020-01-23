@@ -29,7 +29,7 @@ This is my first time diving into the VR development world. My goal was to just 
 
 `Date:` Jan 17th, 2020 - Magruder Hall
 
-`Time:` **9 am - 9:33 am**
+`Time:` **9:00 am - 9:33 am**
 
 **Goals:**
 * Meet with whole team
@@ -67,6 +67,51 @@ This is my first time diving into the VR development world. My goal was to just 
 * Put git/Github on MATLAB
 * Make a 2D demo work on the VR lenses
 * Create a simple dot and see it through the lenses
+* Show a different image in each eye
+* Put a fixation cross
+* Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
+* Create a 3D image
+
+## Work Day #3
+
+`Date:` Jan 22nd, 2020 - Magruder Hall
+
+`Time:` **1:45 pm - 3:00 pm**
+
+**Goals:**
+* Do Psychtoolbox tutorials
+
+**What I Did:**
+* Psychtoolbox tutorials 
+
+**My Next Tasks:**
+* Install Psychtoolbox on own laptop
+* Git/Github on MATLAB
+* Make 2D demo work on VR
+* Create Dot & Move It
+* Show a different image in each eye
+* Put a fixation cross
+* Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
+* Create a 3D image
+
+## Work Day #4
+
+`Date:` Jan 23rd, 2020 - Magruder Hall
+
+`Time:` **3 pm - 5:50 pm**
+
+**Goals:**
+* Install Psychtoolbox on own laptop
+* Git/Github on MATLAB
+* Make 2D demo work on VR
+
+**What I Did:**
+* Install Psychtoolbox on own laptop
+* Git/Github on MATLAB
+* Make 2D demo work on VR
+
+**My Next Tasks:**
+* Create Dot & Move It
 * Show a different image in each eye
 * Put a fixation cross
 * Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
