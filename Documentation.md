@@ -123,7 +123,8 @@ This is my first time diving into the VR development world. My goal was to just 
 
 `Date:` Jan 29th, 2020 - Magruder Hall
 
-`Time:` **10:20 am - 12:10 pm & 2 pm - 3 pm **
+`Time:` **10:20 am - 12:10 pm**
+`Time:` **10:20 am - 12:10 pm & 2 pm - 3 pm**
 
 **Goals:**
 * Become more familiar with OpenGL, HMD, Monoscopic/Stereoscopic, Oculus Rift
