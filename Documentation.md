@@ -118,3 +118,23 @@ This is my first time diving into the VR development world. My goal was to just 
 * Put a fixation cross
 * Familiarize more with Psychtoolbox, HMD, OpenGL, and the Oculus Rift for Developers webpage
 * Create a 3D image
+
+## Work Day #5
+
+`Date:` Jan 29th, 2020 - Magruder Hall
+
+`Time:` **10:20 am - 12:10 pm**
+
+**Goals:**
+* Become more familiar with OpenGL, HMD, Monoscopic/Stereoscopic, Oculus Rift
+
+**What I Did:**
+* Researched VR stuff ^^
+* Uploaded an image into the VR lens
+
+**My Next Tasks:**
+* Put a fixation cross
+* Show a different image in each eye
+* Make a demo work with head tracking
+* Could possibly make 3D image and import the .obj file into Matlab and see it through the VR
+* Create a 3D image
