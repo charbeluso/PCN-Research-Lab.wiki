@@ -138,3 +138,23 @@ This is my first time diving into the VR development world. My goal was to just 
 * Make a demo work with head tracking
 * Could possibly make 3D image and import the .obj file into Matlab and see it through the VR
 * Create a 3D image
+
+## Work Day #6
+
+`Date:` Feb. 3rd, 2020 - Magruder Hall
+
+`Time:` **10 am - 12:15 pm & 2 pm - 3 pm**
+
+**Goals:**
+* Make 3DDrawDotsDemo work on VR & implement the head tracking
+
+**What I Did:**
+* Worked on making the 3DDrawDotsDemo show on VR & implement the head tracking
+
+**My Next Tasks:**
+* Finish making 3DDrawDotsDemo to work with VR
+* Put a fixation cross
+* Show a different image in each eye
+* Make a demo work with head tracking
+* Could possibly make 3D image and import the .obj file into Matlab and see it through the VR
+* Create a 3D image
