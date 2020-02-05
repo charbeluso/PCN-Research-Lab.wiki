@@ -142,9 +142,11 @@ This is my first time diving into the VR development world. My goal was to just 
 ## Work Day #6 & #7
 
 `Date:` Feb. 3rd, 2020 - Magruder Hall
+
 `Time:` **10 am - 12:15 pm & 2 pm - 3 pm**
 
 `Date:` Feb. 5th, 2020 - Magruder Hall
+
 `Time:` **2 pm - 3 pm**
 
 
