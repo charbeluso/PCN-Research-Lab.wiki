@@ -163,3 +163,27 @@ This is my first time diving into the VR development world. My goal was to just 
 * Make a demo work with head tracking
 * Could possibly make 3D image and import the .obj file into Matlab and see it through the VR
 * Create a 3D image
+
+## COVID-19 Update
+
+`Date:` March 16 - End of Semester
+
+**No more lab research due to pandemic.**
+
+## Work Day #1
+
+`Date:` Aug. 31, 2020 - Magruder Hall
+
+`Time:` **9:20 am - 10:30 am**
+
+**Goals:**
+* Get reacquainted with software 
+
+**What I Did:**
+* Cable management
+* Reviewed MATLAB programs
+* Started up the Oculus Rift to make sure everything still works fine
+
+**My Next Tasks:**
+* Figure out where to go from here
+* Upload code to Github
