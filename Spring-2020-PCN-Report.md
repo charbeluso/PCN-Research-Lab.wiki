@@ -1,26 +1,26 @@
 What I did:
 * Got familiar with Oculus Rift API
-  * Rift Development
-  * Oculus Develop Page for Developers
+  * [Rift Development](https://developer.oculus.com/rift/)
+  * [Oculus Develop Page for Developers](https://developer.oculus.com/develop/)
 * Got familiar with PsychToolbox
-  * PsychVRToolbox
-  * PsychOpenHMDVR
-  * OculusVR
-  * PsychOculusVR
-  * PsychOculusVR1
-  * PsychOculusVRCore
-  * PsychVRHMD
-  * VRHMDDemo
-  * VRHMDDemo1
+  * [PsychVRToolbox](http://psychtoolbox.org/docs/PsychVRToolbox)
+  * [PsychOpenHMDVR](http://psychtoolbox.org/docs/PsychOpenHMDVR)
+  * [OculusVR](http://psychtoolbox.org/docs/OculusVR)
+  * [PsychOculusVR](http://psychtoolbox.org/docs/PsychOculusVR)
+  * [PsychOculusVR1](http://psychtoolbox.org/docs/PsychOculusVR1)
+  * [PsychOculusVRCore](http://psychtoolbox.org/docs/PsychOculusVRCore)
+  * [PsychVRHMD](http://psychtoolbox.org/docs/PsychVRHMD)
+  * [VRHMDDemo](http://psychtoolbox.org/docs/VRHMDDemo)
+  * [VRHMDDemo1](http://psychtoolbox.org/docs/VRHMDDemo1)
 * Did tutorials for PsychToobox
-  * ptbutorials
+  * [ptbtutorials](http://peterscarfe.com/ptbtutorials.html)
 * Rewrote PsychDemos to get familiar with syntax and functionality
-  * PsychDemos
+  * [PsychDemos](http://psychtoolbox.org/docs/PsychDemos)
   * Demos specifically for VR to make sure I could see through the VR  lenses with MATLAB
-    * VRHMDDemo
-    * VRHMDDemo1
+    * [VRHMDDemo](http://psychtoolbox.org/docs/VRHMDDemo)
+    * [VRHMDDemo1](http://psychtoolbox.org/docs/VRHMDDemo1)
 * Realized I also needed to get familiar with OpenGL:
-  * OpenGL
+  * [OpenGL](https://www.opengl.org/)
 
 * Wrote code that showed different text in each eye
 * Wrote code that showed different images in each eye
