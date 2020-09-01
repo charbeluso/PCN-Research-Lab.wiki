@@ -1,5 +1,5 @@
 # Welcome to the PCN-Research-Lab Wiki!
-This repository hosts the virtual reality code I am creating for the Perceptual and Cognitive Neuroscience (PCN) Laboratory at Mississippi State University.
+This repository hosts the virtual reality code I am creating for the Perception and Cognitive Neuroscience (PCN) Laboratory at Mississippi State University.
 More information about the research done in the PCN Lab can be found [here](http://pcn.psychology.msstate.edu/).
 
 ## Overview
