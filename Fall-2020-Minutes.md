@@ -33,7 +33,7 @@
 `Time:` **5 pm - 7 pm **
 
 **What I Did:**
-* Upload code to Gihub
+* Upload code to Github
 * Figure out which code works & what to work with
 
 **What needs to be worked on:**
@@ -44,4 +44,19 @@
 **My Next Tasks:**
 * Fix broken code
 * Make the cloud of dots show on the headset
+* Figure out how to use VR controllers in psychtoolbox
+
+## Work Day #3
+
+`Date:` Oct. 12th, 2020 - Virtual
+
+`Time:` **10:45 am - 1:30 pm **
+
+**What I Did:**
+* Review Code
+* Extracted the dots portion from the teapot demo (VRHMDDemo1.m) and combined it with the DrawDots3DDemo.m to make the DotCloudinVRPractice.m file to mess with floating dots
+
+**My Next Tasks:**
+* Fix broken code (HMDPractice.m, VRDotSpiralCloud, VRDrawDots3D)
+* Fix "Field of View" so that the cloud of dots are more immersive
 * Figure out how to use VR controllers in psychtoolbox
