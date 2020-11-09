@@ -60,3 +60,20 @@
 * Fix broken code (HMDPractice.m, VRDotSpiralCloud, VRDrawDots3D)
 * Fix "Field of View" so that the cloud of dots are more immersive
 * Figure out how to use VR controllers in psychtoolbox
+
+## Work Day #4
+
+`Date:` Nov. 9th, 2020 - Virtual
+
+`Time:` **9 am - 12:45 pm **
+
+**What I Did:**
+* Mess with DotCloudinVRPractice.m to try to improve the field of view and put this in DotCloudinVRPracticeFOV.m
+
+**My Next Tasks:**
+* Figure out lighting
+* Figure out how to adjust distance of cloud to headset based on position of person so that they can get closer to the dots
+* Put random dots all around the person
+* Figure out how to use VR controllers in psychtoolbox
+   * Instead of updating the global position (x,y,z) by mouse movement, use VR controls
+* Fix broken code (HMDPractice.m, VRDotSpiralCloud, VRDrawDots3D)
