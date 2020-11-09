@@ -77,4 +77,5 @@
 * Put random dots all around the person
 * Figure out how to use VR controllers in psychtoolbox
    * Instead of updating the global position (x,y,z) by mouse movement, use VR controls
+   * Be able to read hand position to do things like get a response (look into handStatus, localHandPoseMatrix, globalHandPoseMatrix, handTrackingSupported)
 * Fix broken code (HMDPractice.m, VRDotSpiralCloud, VRDrawDots3D)
