@@ -50,7 +50,7 @@
 
 `Date:` Oct. 12th, 2020 - Virtual
 
-`Time:` **10:45 am - 1:30 pm **
+`Time:` **10:45 am - 1:30 pm**
 
 **What I Did:**
 * Review Code
@@ -65,7 +65,7 @@
 
 `Date:` Nov. 9th, 2020 - Virtual
 
-`Time:` **9 am - 12:45 pm **
+`Time:` **9 am - 12:45 pm**
 
 **What I Did:**
 * Mess with DotCloudinVRPractice.m to try to improve the field of view and put this in DotCloudinVRPracticeFOV.m
