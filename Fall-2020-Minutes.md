@@ -69,6 +69,7 @@
 
 **What I Did:**
 * Mess with DotCloudinVRPractice.m to try to improve the field of view and put this in DotCloudinVRPracticeFOV.m
+* Had to search up the difference between modelview matrix and projection matrix to change the field of view so that its 3D
 
 **My Next Tasks:**
 * Figure out lighting
