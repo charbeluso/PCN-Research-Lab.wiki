@@ -77,3 +77,6 @@ fields to similar or corresponding buttons on the regular keyboard." - http://ps
 * Clean up code
 * Put code in Github
 * Documentation
+
+**Update**
+* Dr. Pratte said not to work on Unity stuff and just get input from the keyboard.
