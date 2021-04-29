@@ -80,3 +80,14 @@ fields to similar or corresponding buttons on the regular keyboard." - http://ps
 
 **Update**
 * Dr. Pratte said not to work on Unity stuff and just get input from the keyboard.
+
+## Work Day #5
+
+`Date:` April 29th, 2021 - Virtual
+
+`Time:` **9 am - 1 pm**
+
+**What I did:**
+* Clean up code into final script
+* Clean Up Git
+* Add documentation
